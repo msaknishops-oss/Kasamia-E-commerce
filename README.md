@@ -1,2 +1,2 @@
-# Kasamia-E-commerce
+# Kosamia-E-commerce
 Clothing BrandS
